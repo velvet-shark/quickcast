@@ -15,6 +15,10 @@ export const guidesSidebar: Sidebar = {
           text: "Deterministic Deployments (CREATE2)",
           link: "/guides/deterministic-deployments-using-create2",
         },
+        {
+          text: "Deterministic Deployments (CREATE3)",
+          link: "/guides/deterministic-deployments-using-create3",
+        },
         { text: "Multi-Chain Deployments", link: "/guides/multi-chain-deployments" },
         { text: "Upgrading Contracts", link: "/guides/upgrading-contracts" },
       ],
@@ -27,6 +31,7 @@ export const guidesSidebar: Sidebar = {
         { text: "Fuzz Corpus Workflow", link: "/guides/fuzz-corpus" },
         { text: "Mutation Testing", link: "/guides/mutation-testing" },
         { text: "Property Generation", link: "/guides/forge-properties" },
+        { text: "Exploit Search", link: "/guides/forge-exploit" },
         { text: "Invariant Testing", link: "/guides/invariant-testing" },
         { text: "Symbolic Testing", link: "/guides/symbolic-testing" },
         {
@@ -46,6 +51,7 @@ export const guidesSidebar: Sidebar = {
       text: "Networks & Payments",
       items: [
         { text: "Tempo", link: "/guides/tempo" },
+        { text: "Tempo Zones", link: "/guides/tempo-zones" },
         { text: "Monad", link: "/guides/monad" },
         { text: "MPP-backed RPC Endpoints", link: "/guides/mpp" },
       ],
